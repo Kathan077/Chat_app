@@ -1,0 +1,62 @@
+.chat-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #1a1a1a ;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+ 
+}
+h2{
+    color: rgb(205, 205, 205);
+    background-color: #2c2c2c;
+    padding: 15px 20px ;
+    margin-top: -1px;
+}
+
+.message {
+  background: #711fec;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 15px;
+margin-top: 40px;
+  width: fit-content;
+}
+.login {
+  height: 40px;
+
+  background:  #da3636;
+  color: #1c1c1c;
+  font-weight: bolder;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.login:hover {
+  background: #ffffffc3;
+  
+}
+
+
+.input-box {
+  display: flex;
+  padding: 25px;
+  background: #2c2c3e;
+ 
+}
+
+.input-box input {
+  flex: 1;
+  padding: 8px;
+}
+
+.input-box button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+}

@@ -1,0 +1,36 @@
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px,solid ,none;
+  padding: 25px 50px 50px;
+  border-radius: 5px;
+
+  box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.388);
+}
+h2{
+    text-align: center;
+    font-size:xx-large;
+}
+
+.login-container input {
+  padding: 8px;
+}
+
+.login-container button {
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+  border:none;
+  background-color:rgba(0, 0, 0, 0.372);
+    
+  color: black;
+}
+
+
+.login-container button:hover{
+    background-color: rgba(0, 0, 0, 0.29);
+    transform: translate(1px);
+}
